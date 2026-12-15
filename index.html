@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posyandu Sehat</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f0fff5;
+    color: #333;
+}
+header {
+    background: #07976b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+nav {
+    background: #066b4d;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    display: inline-block;
+}
+section {
+    padding: 30px 15px;
+    text-align: center;
+}
+h2 {
+    color: #07845b;
+}
+button {
+    background: #ff75a7;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 7px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background: #e34e87;
+}
+.kotak {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0002;
+}
+.penjelasan {
+    display: none;
+    background: #e2f9eb;
+    padding: 18px;
+    margin: 10px auto;
+    border-radius: 10px;
+    line-height: 1.7;
+    max-width: 650px;
+    text-align: left;
+}
+img {
+    width: 90%;
+    max-width: 600px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+footer {
+    background: #066b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌸 POSYANDU SEHAT 🌸</h1>
+<p>Pelayanan Kesehatan Ibu dan Anak</p>
+</header>
+
+<nav>
+<a href="#home">Beranda</a>
+<a href="#profil">Profil</a>
+<a href="#layanan">Layanan</a>
+<a href="#kesehatan">Kesehatan</a>
+<a href="#gizi">Gizi</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<section id="home">
+<h2>SELAMAT DATANG DI POSYANDU</h2>
+<img src="WhatsApp Image 2026-12-07 at 9.57.10 AM.jpeg\" alt="Ibu dan anak">
+
+<p>Posyandu membantu masyarakat mendapatkan pelayanan kesehatan ibu dan anak.</p>
+<button onclick="buka('homeinfo')">Baca Penjelasan</button>
+<div class="penjelasan" id="homeinfo">
+Posyandu merupakan tempat pelayanan kesehatan masyarakat.
+Kegiatan Posyandu membantu memantau kesehatan ibu hamil,
+bayi, balita, dan keluarga.
+</div>
+</section>
+
+<section id="profil">
+<h2>PROFIL POSYANDU</h2>
+
+<div class="kotak">
+<button onclick="buka('visi')">Visi Posyandu</button>
+<div class="penjelasan" id="visi">
+Visi Posyandu adalah mewujudkan masyarakat yang sehat,
+mandiri, dan memiliki kualitas hidup yang baik.
+</div>
+
+<button onclick="buka('misi')">Misi Posyandu</button>
+<div class="penjelasan" id="misi">
+1. Meningkatkan pelayanan kesehatan masyarakat.<br>
+2. Memantau pertumbuhan bayi dan balita.<br>
+3. Memberikan edukasi kesehatan.<br>
+4. Meningkatkan kesadaran hidup sehat.
+</div>
+
+<button onclick="buka('tujuan')">Tujuan Posyandu</button>
+<div class="penjelasan" id="tujuan">
+Membantu masyarakat memperoleh pelayanan kesehatan
+dasar dan meningkatkan kesadaran menjaga kesehatan.
+</div>
+</div>
+</section>
+
+<section id="layanan">
+<h2>JENIS PELAYANAN</h2>
+
+<div class="kotak">
+<button onclick="buka('timbang')">Penimbangan Balita</button>
+<div class="penjelasan" id="timbang">
+Penimbangan balita dilakukan untuk mengetahui berat badan
+anak secara berkala. Hasilnya digunakan untuk memantau
+pertumbuhan anak.
+</div>
+
+<button onclick="buka('ukur')">Pengukuran Tinggi Badan</button>
+<div class="penjelasan" id="ukur">
+Pengukuran tinggi atau panjang badan membantu mengetahui
+pertumbuhan fisik anak sesuai dengan usianya.
+</div>
+
+<button onclick="buka('imun')">Imunisasi</button>
+<div class="penjelasan" id="imun">
+Imunisasi membantu membentuk kekebalan tubuh anak
+terhadap penyakit tertentu. Jadwal imunisasi mengikuti
+anjuran tenaga kesehatan.
+</div>
+
+<button onclick="buka('ibu')">Pemeriksaan Ibu Hamil</button>
+<div class="penjelasan" id="ibu">
+Pemeriksaan ibu hamil membantu memantau kondisi kesehatan
+ibu dan perkembangan kehamilan.
+</div>
+
+<button onclick="buka('asi')">Konsultasi ASI</button>
+<div class="penjelasan" id="asi">
+Konsultasi ASI memberikan informasi mengenai manfaat ASI
+dan dukungan pemberian ASI kepada bayi.
+</div>
+</div>
+</section>
+
+<section id="kesehatan">
+<h2>INFORMASI KESEHATAN</h2>
+
+<div class="kotak">
+<button onclick="buka('bayi')">Kesehatan Bayi</button>
+<div class="penjelasan" id="bayi">
+Kesehatan bayi perlu dijaga dengan pemberian nutrisi,
+imunisasi, kebersihan, dan pemeriksaan rutin.
+</div>
+
+<button onclick="buka('balita')">Kesehatan Balita</button>
+<div class="penjelasan" id="balita">
+Balita membutuhkan makanan bergizi, aktivitas bermain,
+istirahat cukup, dan pemantauan pertumbuhan.
+</div>
+
+<button onclick="buka('hamil')">Kesehatan Ibu Hamil</button>
+<div class="penjelasan" id="hamil">
+Ibu hamil dianjurkan melakukan pemeriksaan kehamilan rutin,
+mengonsumsi makanan bergizi, dan mengikuti arahan bidan.
+</div>
+
+<button onclick="buka('lansia')">Kesehatan Lansia</button>
+<div class="penjelasan" id="lansia">
+Lansia membutuhkan pemeriksaan kesehatan rutin,
+aktivitas fisik sesuai kemampuan, dan makanan bergizi.
+</div>
+</div>
+</section>
+
+<section id="gizi">
+<h2>EDUKASI GIZI</h2>
+
+<div class="kotak">
+<button onclick="buka('makanan')">Makanan Bergizi</button>
+<div class="penjelasan" id="makanan">
+Makanan bergizi terdiri dari makanan pokok, lauk-pauk,
+sayuran, dan buah-buahan dengan porsi yang seimbang.
+</div>
+
+<button onclick="buka('vitamin')">Manfaat Vitamin</button>
+<div class="penjelasan" id="vitamin">
+Vitamin membantu menjaga fungsi tubuh dan mendukung
+pertumbuhan. Kebutuhannya dipenuhi melalui makanan
+beragam dan sesuai kebutuhan.
+</div>
+
+<button onclick="buka('air')">Pentingnya Minum Air</button>
+<div class="penjelasan" id="air">
+Air membantu menjaga keseimbangan cairan tubuh dan
+mendukung fungsi organ.
+</div>
+</div>
+</section>
+
+<section id="jadwal">
+<h2>JADWAL POSYANDU</h2>
+<div class="kotak">
+<button onclick="buka('jadwalinfo')"> Jadwal Pelayanan</button>
+<div class="penjelasan" id="jadwalinfo">
+jadwal pelayanan:<br>
+Senin: Pemeriksaan ibu hamil.<br>
+Selasa: Penimbangan balita.<br>
+Rabu: Konsultasi gizi.<br>
+Kamis: Pelayanan kesehatan anak.<br>
+Jumat: Edukasi kesehatan.<br><br>
+Jadwal sebenarnya menyesuaikan Posyandu setempat.
+</div>
+</div>
+</section>
+
+<section id="kontak">
+<h2>HUBUNGI KAMI</h2>
+<div class="kotak">
+<button onclick="buka('alamat')">Alamat Posyandu</button>
+<div class="penjelasan" id="alamat">
+    Alamat: jawa barat,subang,pusakanagara,dsn.mundusari
+</div> 
+
+<button onclick="buka('petugas')">Informasi Petugas</button>
+<div class="penjelasan" id="petugas">
+Petugas Posyandu terdiri dari kader kesehatan
+dan tenaga kesehatan yang memberikan pelayanan.
+</div>
+
+<button onclick="buka('bantuan')">Bantuan</button>
+<div class="penjelasan" id="bantuan">
+Silakan datang ke Posyandu atau fasilitas kesehatan
+terdekat untuk mendapatkan informasi lebih lanjut.
+</div>
+</div>
+</section>
+
+<footer>
+<h3>🌸 POSYANDU SEHAT 🌸</h3>
+<p>Sehat Ibu, Sehat Anak, Sehat Indonesia</p>
+<p>© 2026 Posyandu Sehat</p>
+</footer>
+
+<script>
+function buka(id) {
+    let bagian = document.getElementById(id);
+
+    if (bagian.style.display === "block") {
+        bagian.style.display = "none";
+    } else {
+        bagian.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
